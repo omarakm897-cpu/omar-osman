@@ -1,0 +1,11 @@
+while True:
+     num1 = float(input("number1 = ").strip())
+     num2 = float(input("number2 = ").strip())
+     print ("gam3 = " + str (num1 + num2))
+     print ("tar7 = " + str (num1 - num2))
+     print ("drb = " + str (num1 * num2))
+     print ("9esma = " + str (num1 / num2))  
+     another = str(input("do you want another calculate? (yes/no) ").strip())
+     if another == "yes": continue
+     if another == "no":print("you are welcom!"); break
+     else:print("invalid input"); break
